@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-orange: #f97316; /* orange-500 */
+}
+
+/* Base styles and variables */
+:root {
+  --product-gradient: linear-gradient(135deg, #ffb74d 0%, #ffa726 100%);
+}
+
+body {
+  background: var(--product-gradient);
+  color: white;
+  transition: background 1s ease-in-out;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: var(--color-brand-orange);
+  color: white;
+}
+
+/* Hide scrollbars for a cleaner app-like feel */
+::-webkit-scrollbar {
+  display: none;
+}
+
+* {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
