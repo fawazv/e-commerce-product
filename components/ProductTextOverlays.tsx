@@ -74,7 +74,7 @@ export default function ProductTextOverlays({ product }: Props) {
             className="relative"
             style={{ height: "500vh" }}
         >
-            <div className="sticky top-0 h-screen w-full overflow-hidden pointer-events-none">
+            <div className="sticky top-0 h-screen w-full overflow-hidden pointer-events-none pt-20">
                 {/* Section 1 */}
                 <OverlaySection
                     title={product.section1.title}
@@ -95,7 +95,7 @@ export default function ProductTextOverlays({ product }: Props) {
                 {/* Stats pills */}
                 <motion.div
                     style={{ opacity: opStats, y: yStats }}
-                    className="absolute top-[30%] left-1/2 -translate-x-1/2 flex gap-4 pointer-events-none"
+                    className="absolute top-[32%] left-1/2 -translate-x-1/2 flex gap-4 pointer-events-none"
                 >
                     {product.stats.map((s: { label: string; val: string }) => (
                         <div key={s.label} className="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl px-6 py-4 text-center">
@@ -116,7 +116,7 @@ export default function ProductTextOverlays({ product }: Props) {
                 {/* Features pills */}
                 <motion.div
                     style={{ opacity: opFeatures, y: yFeatures }}
-                    className="absolute top-[15%] right-8 md:right-16 flex flex-col gap-3 pointer-events-none"
+                    className="absolute top-[20%] right-8 md:right-16 flex flex-col gap-3 pointer-events-none"
                 >
                     {product.features.map((f: string) => (
                         <div key={f} className="bg-black/30 backdrop-blur-md border border-white/20 rounded-full px-5 py-2 text-sm font-semibold text-white flex items-center gap-2">

@@ -76,7 +76,7 @@ export const products: Product[] = [
                 "100% Satisfaction Guarantee. Not happy? We'll replace it, no questions asked.",
         },
         frameCount: 192,
-        imageExtension: "jpg",
+        imageExtension: "webp",
     },
     {
         id: "chocolate",
@@ -125,7 +125,7 @@ export const products: Product[] = [
             returnPolicy: "Taste the difference or get your money back.",
         },
         frameCount: 192,
-        imageExtension: "jpg",
+        imageExtension: "webp",
     },
     {
         id: "pomegranate",
@@ -174,6 +174,6 @@ export const products: Product[] = [
             returnPolicy: "Damaged in transit? Instant replacement available.",
         },
         frameCount: 192,
-        imageExtension: "jpg",
+        imageExtension: "webp",
     },
 ];

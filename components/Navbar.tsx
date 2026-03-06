@@ -8,7 +8,11 @@ export default function Navbar() {
     const [menuOpen, setMenuOpen] = useState(false);
 
     useEffect(() => {
-        const handleScroll = () => setScrolled(window.scrollY > 60);
+        const handleScroll = () => {
+            // Hero section is 500vh — stay transparent until fully scrolled past it
+            const heroHeight = 5 * window.innerHeight;
+            setScrolled(window.scrollY > heroHeight);
+        };
         window.addEventListener("scroll", handleScroll);
         return () => window.removeEventListener("scroll", handleScroll);
     }, []);
